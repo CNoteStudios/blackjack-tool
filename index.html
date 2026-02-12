@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackjack Machine Strategy</title>
+
+<style>
+body {
+font-family: Arial;
+padding: 20px;
+background: #0b0f14;
+color: white;
+}
+
+h1 { font-size: 22px; }
+
+table {
+border-collapse: collapse;
+width: 100%;
+margin-bottom: 20px;
+}
+
+td, th {
+border: 1px solid #444;
+padding: 6px;
+text-align: center;
+}
+
+.good { color: #00e676; }
+</style>
+</head>
+<body>
+
+<h1>Blackjack Machine Strategy</h1>
+
+<p><b>Game:</b> Single Deck • BJ pays 2:1 • S17 • Double 10-11 only</p>
+<p class="good"><b>Estimated House Edge: Player Advantage Game</b></p>
+
+<h2>Hard Totals</h2>
+<table>
+<tr><th>Total</th><th>Play</th></tr>
+<tr><td>17+</td><td>Stand</td></tr>
+<tr><td>13–16</td><td>Stand vs 2–6, Hit otherwise</td></tr>
+<tr><td>12</td><td>Stand vs 4–6</td></tr>
+<tr><td>11</td><td>Double</td></tr>
+<tr><td>10</td><td>Double vs 2–9</td></tr>
+<tr><td>9</td><td>Hit</td></tr>
+<tr><td>8 or less</td><td>Hit</td></tr>
+</table>
+
+<h2>Soft Totals</h2>
+<table>
+<tr><th>Hand</th><th>Play</th></tr>
+<tr><td>A,8+</td><td>Stand</td></tr>
+<tr><td>A,7</td><td>Stand vs 2–8, Hit otherwise</td></tr>
+<tr><td>A,6</td><td>Hit</td></tr>
+<tr><td>A,5 or less</td><td>Hit</td></tr>
+</table>
+
+<h2>Pairs</h2>
+<table>
+<tr><th>Pair</th><th>Play</th></tr>
+<tr><td>A,A</td><td>Split</td></tr>
+<tr><td>10,10</td><td>Stand</td></tr>
+<tr><td>9,9</td><td>Stand vs 2–6,8–9</td></tr>
+<tr><td>8,8</td><td>Split</td></tr>
+<tr><td>7,7</td><td>Hit</td></tr>
+<tr><td>6,6</td><td>Hit</td></tr>
+<tr><td>5,5</td><td>Play as 10</td></tr>
+<tr><td>4,4</td><td>Hit</td></tr>
+<tr><td>3,3</td><td>Hit</td></tr>
+<tr><td>2,2</td><td>Hit</td></tr>
+</table>
+
+</body>
+</html>
